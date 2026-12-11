@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="format-detection" content="telephone=no">
+<title>購物寓｜商品內容編輯 招募夥伴</title>
+<meta name="description" content="購物寓招募電商商品內容編輯：遠端兼職、彈性工時、時薪 NT$240。無文案編輯經驗也可應徵，長短期皆可。">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --orange:#FF7A1A;
+  --orange-deep:#F26100;
+  --orange-soft:#FFE3CC;
+  --purple:#7A0F78;
+  --purple-deep:#5B0A5A;
+  --purple-soft:#F1E4F2;
+  --cream:#FDF5EA;
+  --ink:#1B1B1B;
+  --muted:#5E5560;
+  --white:#FFFFFF;
+}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{
+  margin:0;
+  background:#F3E9DC;
+  color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC","Microsoft JhengHei","Heiti TC",Arial,sans-serif;
+  font-size:16px;
+  line-height:1.7;
+  -webkit-font-smoothing:antialiased;
+}
+.page{
+  max-width:720px;
+  margin:0 auto;
+  background:var(--cream);
+  overflow:hidden;
+  position:relative;
+}
+h1,h2,h3,p{margin:0}
+a{color:inherit}
+svg{display:block}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;
+  padding:22px 20px 34px;
+  background:var(--cream);
+  overflow:hidden;
+}
+.hero::before{
+  content:"";position:absolute;right:-70px;top:-60px;width:220px;height:220px;
+  background:var(--orange-soft);border-radius:50%;
+}
+.hero::after{
+  content:"";position:absolute;left:-90px;bottom:-90px;width:240px;height:240px;
+  background:var(--purple-soft);border-radius:50%;
+}
+.hero > *{position:relative;z-index:1}
+.brand{display:flex;align-items:center;gap:10px}
+.brand-name{font-size:22px;font-weight:700;letter-spacing:.08em;line-height:1}
+.badge{
+  display:inline-block;margin-top:20px;
+  background:var(--purple);color:#fff;
+  font-weight:800;font-size:17px;letter-spacing:.12em;
+  padding:6px 20px;border-radius:999px;
+}
+.hero h1{
+  margin-top:14px;
+  font-size:clamp(36px,11vw,60px);
+  line-height:1.15;font-weight:900;letter-spacing:.02em;
+  color:var(--purple-deep);
+}
+.hero h1 small{
+  display:block;font-size:.42em;font-weight:800;color:var(--ink);letter-spacing:.06em;margin-top:2px;
+}
+.underline{
+  width:min(280px,70%);height:8px;margin-top:10px;border-radius:8px;
+  background:var(--orange);
+}
+.hero .ask{
+  margin-top:20px;
+  font-size:clamp(21px,6.2vw,30px);
+  line-height:1.5;font-weight:800;
+}
+.hl{color:var(--orange-deep);box-shadow:inset 0 -.28em 0 var(--orange-soft)}
+.keep{
+  background:var(--orange-soft);padding:0 .15em;border-radius:6px;margin:0 .04em;
+}
+.banner{
+  display:inline-block;margin-top:16px;
+  background:var(--orange);color:#fff;
+  font-weight:900;font-size:clamp(22px,6.6vw,32px);
+  padding:6px 22px 6px 18px;
+  transform:skewX(-8deg);
+}
+.banner span{display:block;transform:skewX(8deg)}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.chip{
+  display:flex;align-items:center;gap:8px;
+  background:var(--white);border:2px solid var(--purple);
+  color:var(--purple-deep);font-weight:800;font-size:15px;
+  padding:7px 14px 7px 10px;border-radius:999px;
+}
+.chip svg{width:22px;height:22px;flex:none}
+
+/* ---------- CTA button ---------- */
+.cta-wrap{margin-top:24px}
+.cta{
+  display:flex;align-items:center;justify-content:center;gap:10px;
+  width:100%;min-height:60px;padding:14px 20px;
+  background:#06C755;color:#fff;text-decoration:none;
+  font-size:19px;font-weight:900;letter-spacing:.04em;line-height:1.3;
+  border-radius:16px;
+  box-shadow:0 6px 0 #04913E,0 12px 22px rgba(6,199,85,.28);
+  -webkit-tap-highlight-color:transparent;
+  animation:nudge 2.4s ease-in-out infinite;
+}
+.cta:active{transform:translateY(3px);box-shadow:0 3px 0 #04913E}
+.cta svg{width:30px;height:30px;flex:none}
+.cta-note{margin-top:14px;text-align:center;font-size:14px;color:var(--muted)}
+@keyframes nudge{
+  0%,100%{transform:translateY(0)}
+  50%{transform:translateY(-3px)}
+}
+@media (prefers-reduced-motion:reduce){.cta{animation:none}}
+
+/* ---------- Tagline band ---------- */
+.band{
+  background:var(--purple);color:#fff;
+  padding:30px 20px;text-align:center;position:relative;
+}
+.band h2{font-size:clamp(22px,6.4vw,32px);line-height:1.4;font-weight:900}
+.band h2 em{font-style:normal;color:#FFC796}
+.band p{margin-top:10px;font-size:16px;opacity:.95}
+.mock{display:flex;justify-content:center;gap:12px;margin-bottom:22px}
+.mock svg{width:100%;max-width:340px;height:auto}
+
+/* ---------- Sections ---------- */
+.section{padding:34px 20px 8px}
+.sec-head{display:flex;align-items:center;gap:12px;margin-bottom:16px}
+.sec-head .tag{
+  background:var(--orange);color:#fff;font-weight:900;font-size:14px;
+  letter-spacing:.1em;padding:3px 12px;border-radius:6px;flex:none;
+}
+.sec-head h2{font-size:24px;font-weight:900;color:var(--purple-deep);line-height:1.3}
+.cards{display:grid;grid-template-columns:1fr;gap:14px}
+.card{
+  display:flex;gap:14px;align-items:flex-start;
+  background:var(--white);border-radius:18px;padding:16px;
+  border:1px solid #EDDCC8;
+  box-shadow:0 4px 14px rgba(122,15,120,.07);
+}
+.icon{
+  flex:none;width:52px;height:52px;border-radius:14px;
+  background:var(--purple-soft);display:flex;align-items:center;justify-content:center;
+}
+.icon.o{background:var(--orange-soft)}
+.icon svg{width:30px;height:30px}
+.card h3{font-size:18px;font-weight:800;line-height:1.4;color:var(--ink)}
+.card p{margin-top:4px;font-size:15.5px;color:var(--muted);line-height:1.65}
+
+.pay{display:grid;grid-template-columns:1fr;gap:14px}
+.pay .card{border:2px solid var(--orange);background:#FFFBF6}
+.rate{
+  display:block;margin-top:4px;font-size:30px;font-weight:900;color:var(--orange-deep);line-height:1.2;
+}
+.rate small{font-size:16px;font-weight:800;color:var(--ink)}
+
+.wrap-end{padding-bottom:6px}
+
+/* ---------- Final CTA ---------- */
+.final{
+  margin:30px 20px 0;padding:28px 20px 26px;
+  background:var(--white);border-radius:24px;border:2px solid var(--purple);
+  text-align:center;
+  box-shadow:0 8px 0 var(--purple-soft);
+}
+.final h2{font-size:clamp(22px,6.2vw,28px);font-weight:900;color:var(--purple-deep);line-height:1.4}
+.final p{margin-top:8px;color:var(--muted);font-size:16px}
+.final .chips{justify-content:center}
+
+footer{
+  padding:26px 20px calc(30px + env(safe-area-inset-bottom));
+  text-align:center;color:var(--muted);font-size:13.5px;
+}
+footer .brand{justify-content:center;margin-bottom:8px}
+
+/* ---------- Desktop ---------- */
+@media (min-width:720px){
+  body{padding:28px 0}
+  .page{border-radius:28px;box-shadow:0 18px 50px rgba(91,10,90,.16)}
+  .hero{padding:34px 44px 44px}
+  .section{padding:44px 44px 8px}
+  .cards.three{grid-template-columns:1fr}
+  .pay{grid-template-columns:1fr 1fr}
+  .band{padding:40px 44px}
+  .final{margin:40px 44px 0;padding:36px 40px}
+  .cta{max-width:460px;margin:0 auto}
+  .cta-wrap{max-width:460px}
+  .final .cta{margin:22px auto 0}
+}
+</style>
+</head>
+<body>
+<div class="page">
+
+  <!-- ================= HERO ================= -->
+  <header class="hero" id="top">
+    <div class="brand">
+      <svg width="46" height="46" viewBox="0 0 64 64" role="img" aria-label="購物寓 標誌">
+        <path d="M6 30 L30 8 L54 30" fill="none" stroke="#1B1B1B" stroke-width="5" stroke-linecap="square" stroke-linejoin="miter"/>
+        <path d="M12 30 V58" stroke="#1B1B1B" stroke-width="5"/>
+        <path d="M22 30 V50" stroke="#1B1B1B" stroke-width="4"/>
+        <g fill="none" stroke="#FF7A1A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M28 28 H32 L35 42 H52 L55 31 H33"/>
+          <path d="M37 31 V41 M42 31 V41 M47 31 V41 M52 36 H34"/>
+        </g>
+        <circle cx="38" cy="48" r="2.6" fill="#FF7A1A"/><circle cx="49" cy="48" r="2.6" fill="#FF7A1A"/>
+      </svg>
+      <span class="brand-name">購物寓</span>
+    </div>
+
+    <span class="badge">招募夥伴</span>
+    <h1>商品內容編輯<small>電商商品內容編輯・寫手</small></h1>
+    <div class="underline" aria-hidden="true"></div>
+
+    <p class="ask">擅長<span class="hl">抓重點</span>，<br>也愛把細節<span class="keep">排整齊</span>？</p>
+    <div class="banner"><span>我們正在找你。</span></div>
+
+    <div class="chips">
+      <div class="chip">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#F26100" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h12v6"/><path d="M4 4v16h8"/><path d="M8 9h5M8 13h3"/><path d="M20 12l-7 7-3 1 1-3 7-7z"/></svg>
+        無文案編輯經驗也可應徵
+      </div>
+      <div class="chip">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#F26100" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18"/><path d="M8 14h.01M12 14h.01M16 14h.01M8 18h.01M12 18h.01"/></svg>
+        長短期皆可
+      </div>
+    </div>
+
+    <div class="cta-wrap">
+      <a class="cta" href="https://lin.ee/OJj5Emf" target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#fff" d="M24 5C12.4 5 3 12.3 3 21.3c0 8 7.1 14.7 16.7 16 .7.1 1.5.4 1.7 1 .2.5.1 1.300 0 1.800l-.3 1.700c-.1.500-.4 2 1.800 1.100 2.200-.9 11.700-6.900 16-11.800C42.200 28.500 45 25.200 45 21.300 45 12.300 35.600 5 24 5z"/><g fill="#06C755"><path d="M13.500 25.500h-1.800v-7.600H13.500zM33.800 25.500h-1.700v-7.600h1.700zM18.100 25.500h-1.600V18h1.600l3 4.700V18h1.600v7.500h-1.600l-3-4.700zM28 25.500h-1.700V18H28z" opacity="0"/></g><path fill="#06C755" d="M12 26.700h3.600v-1.500h-2.100v-6.200H12zM16.900 19h1.500v7.700h-1.500zM19.500 19h1.500l2.200 3.700V19h1.500v7.700h-1.400l-2.300-3.800v3.800h-1.500zM26.500 19h4.100v1.400H28v1.200h2.500v1.400H28v1.200h2.600v1.500h-4.100z"/></svg>
+        加入官方 LINE 立即諮詢
+      </a>
+      <p class="cta-note">點擊按鈕即可前往 LINE，進行職缺諮詢</p>
+    </div>
+  </header>
+
+  <!-- ================= TAGLINE BAND ================= -->
+  <section class="band" aria-label="工作理念">
+    <div class="mock">
+      <svg viewBox="0 0 340 170" role="img" aria-label="商品頁編輯示意圖">
+        <rect x="8" y="14" width="150" height="130" rx="16" fill="#fff"/>
+        <rect x="18" y="24" width="130" height="86" rx="12" fill="#E6D0EA"/>
+        <path d="M54 88 V70 a26 26 0 0 1 52 0 V88" fill="none" stroke="#9C5AA0" stroke-width="7" stroke-linecap="round"/>
+        <rect x="46" y="76" width="16" height="26" rx="8" fill="#B77DBB"/><rect x="98" y="76" width="16" height="26" rx="8" fill="#B77DBB"/>
+        <circle cx="30" cy="127" r="4" fill="#7A0F78"/><circle cx="42" cy="127" r="4" fill="#DAC3DD"/><circle cx="54" cy="127" r="4" fill="#DAC3DD"/>
+        <rect x="190" y="6" width="130" height="98" rx="16" fill="#fff"/>
+        <rect x="200" y="16" width="110" height="64" rx="12" fill="#FFD9B8"/>
+        <rect x="243" y="26" width="24" height="46" rx="8" fill="#FF8F3D"/><rect x="249" y="20" width="12" height="9" rx="3" fill="#F26100"/>
+        <circle cx="212" cy="92" r="4" fill="#7A0F78"/><circle cx="224" cy="92" r="4" fill="#DAC3DD"/><circle cx="236" cy="92" r="4" fill="#DAC3DD"/>
+        <rect x="96" y="110" width="210" height="52" rx="12" fill="#fff"/>
+        <rect x="96" y="110" width="210" height="14" rx="7" fill="#F26100"/>
+        <rect x="106" y="132" width="54" height="8" rx="4" fill="#CBA3CF"/><rect x="106" y="146" width="54" height="8" rx="4" fill="#CBA3CF"/>
+        <rect x="172" y="132" width="120" height="6" rx="3" fill="#B77DBB"/><rect x="172" y="144" width="96" height="6" rx="3" fill="#B77DBB"/>
+        <rect x="8" y="118" width="44" height="44" rx="12" fill="#fff" opacity="0"/>
+      </svg>
+    </div>
+    <h2>把商品寫清楚，<br><em>讓選擇更簡單</em></h2>
+    <p>把商品賣點和規格，<br>寫成顧客一看就懂的介紹</p>
+  </section>
+
+  <!-- ================= JOB ================= -->
+  <section class="section" id="job">
+    <div class="sec-head"><span class="tag">職缺</span><h2>職缺描述</h2></div>
+    <div class="cards">
+      <article class="card">
+        <div class="icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#7A0F78" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h4l11-11a2.800 2.800 0 0 0-4-4L4 16z"/><path d="M13.500 6.500l4 4"/></svg>
+        </div>
+        <div>
+          <h3>撰寫商品文案</h3>
+          <p>依商品圖片與原始資料，撰寫商品標題、特色賣點及商品介紹，讓顧客快速掌握選購重點。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="icon o">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#F26100" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M9 4v16"/></svg>
+        </div>
+        <div>
+          <h3>整理商品規格</h3>
+          <p>核對尺寸、材質、容量、顏色與包裝等資訊，依商品類型填寫欄位，統一格式與計量單位。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#7A0F78" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 12.500l3 3 5-6"/></svg>
+        </div>
+        <div>
+          <h3>編輯與校對內容</h3>
+          <p>檢查用字、錯字與資料一致性，依回饋修訂文案，確認商品頁內容可供上架。</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ================= PAY ================= -->
+  <section class="section" id="pay">
+    <div class="sec-head"><span class="tag">待遇</span><h2>工作待遇</h2></div>
+    <div class="pay">
+      <article class="card">
+        <div class="icon o">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#F26100" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg>
+        </div>
+        <div>
+          <h3>遠端兼職、彈性工時</h3>
+          <p>可在家工作，依個人時間分配工時，並於約定期限內交稿。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="icon o">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#F26100" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+        </div>
+        <div>
+          <h3>時薪制</h3>
+          <span class="rate">NT$240 <small>／小時</small></span>
+          <p>採時薪制的工作依實際工時計算。</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ================= REQUIREMENTS ================= -->
+  <section class="section wrap-end" id="req">
+    <div class="sec-head"><span class="tag">條件</span><h2>應徵條件</h2></div>
+    <div class="cards">
+      <article class="card">
+        <div class="icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#7A0F78" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h14v16H5z"/><path d="M9 9h6M9 13h6M9 17h3"/></svg>
+        </div>
+        <div>
+          <h3>具備中文寫作與編輯能力</h3>
+          <p>能將原始資料整理成自然、好讀的商品介紹，掌握顧客在意的資訊。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#7A0F78" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6.500"/><path d="M16 16l5 5"/><path d="M8.500 11l2 2 3-3.500"/></svg>
+        </div>
+        <div>
+          <h3>細心，熟悉基本文書操作</h3>
+          <p>會使用 Google 文件及試算表，仔細核對商品名稱、規格、數字與單位。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="icon o">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#F26100" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.600 5.600 6 .8-4.400 4.200 1.100 6L12 16.700 6.700 19.600l1.100-6L3.400 9.400l6-.8z"/></svg>
+        </div>
+        <div>
+          <h3>想試試編輯相關工作？無相關經驗者也可以應徵</h3>
+          <p>有文案編輯、校對經驗加分。</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ================= FINAL CTA ================= -->
+  <section class="final" id="apply">
+    <h2>想了解更多？<br>歡迎加入官方 LINE 諮詢</h2>
+    <p>長短期皆可詢問，無文案編輯經驗也可應徵。</p>
+    <a class="cta" href="https://lin.ee/OJj5Emf" target="_blank" rel="noopener noreferrer">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#fff" d="M24 5C12.4 5 3 12.3 3 21.3c0 8 7.1 14.7 16.7 16 .7.1 1.5.4 1.7 1 .2.5.1 1.300 0 1.800l-.3 1.700c-.1.500-.4 2 1.800 1.100 2.200-.9 11.700-6.900 16-11.800C42.200 28.500 45 25.200 45 21.300 45 12.300 35.600 5 24 5z"/><path fill="#06C755" d="M12 26.700h3.600v-1.500h-2.100v-6.200H12zM16.900 19h1.500v7.700h-1.500zM19.500 19h1.500l2.200 3.700V19h1.500v7.700h-1.400l-2.300-3.800v3.800h-1.500zM26.500 19h4.100v1.400H28v1.200h2.500v1.400H28v1.200h2.600v1.500h-4.100z"/></svg>
+      加入官方 LINE 立即諮詢
+    </a>
+  </section>
+
+  <footer>
+    <div class="brand">
+      <svg width="30" height="30" viewBox="0 0 64 64" aria-hidden="true">
+        <path d="M6 30 L30 8 L54 30" fill="none" stroke="#1B1B1B" stroke-width="5" stroke-linecap="square"/>
+        <path d="M12 30 V58" stroke="#1B1B1B" stroke-width="5"/>
+        <g fill="none" stroke="#FF7A1A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M28 28 H32 L35 42 H52 L55 31 H33"/></g>
+        <circle cx="38" cy="48" r="2.6" fill="#FF7A1A"/><circle cx="49" cy="48" r="2.6" fill="#FF7A1A"/>
+      </svg>
+      <span style="font-weight:700;letter-spacing:.08em;color:var(--ink)">購物寓</span>
+    </div>
+    購物寓　電商商品內容編輯　招募夥伴
+  </footer>
+
+</div>
+</body>
+</html>
