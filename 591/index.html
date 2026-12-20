@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="format-detection" content="telephone=no">
+<title>兼職招募｜線上營運夥伴</title>
+<meta name="description" content="居家工作、時間自由、按件計酬。線上營運夥伴兼職招募，無經驗可，加入官方 LINE 諮詢。">
+<style>
+*,*::before,*::after{-webkit-box-sizing:border-box;box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang TC","Microsoft JhengHei","Noto Sans TC","Heiti TC",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
+  color:#2b2b2b;
+  background:#fff6ec;
+  line-height:1.65;
+  font-size:16px;
+  overflow-x:hidden;
+}
+a{color:inherit}
+.wrap{width:100%;max-width:560px;margin:0 auto;padding:0 18px}
+
+/* ---------- Hero ---------- */
+.hero{
+  background:#fff1e0;
+  background:linear-gradient(180deg,#ffe3c4 0%,#fff1e0 55%,#fff6ec 100%);
+  padding:22px 0 30px;
+  position:relative;
+  overflow:hidden;
+}
+.hero::before{
+  content:"";position:absolute;right:-90px;top:-90px;width:260px;height:260px;border-radius:50%;
+  background:#ffb066;opacity:.35;
+}
+.hero::after{
+  content:"";position:absolute;left:-70px;bottom:-80px;width:200px;height:200px;border-radius:50%;
+  background:#ff8a1f;opacity:.12;
+}
+.hero .wrap{position:relative;z-index:1}
+.eyebrow{
+  display:inline-block;font-size:12px;letter-spacing:.14em;font-weight:700;
+  color:#e8710a;border:1px solid #f3a55c;border-radius:999px;padding:3px 12px;background:#fff;
+}
+.hero h1{
+  margin:14px 0 4px;font-size:40px;line-height:1.18;font-weight:900;color:#1f1f1f;letter-spacing:.02em;
+}
+.hero h1 .accent{color:#f27405}
+.hero h2{
+  margin:0 0 16px;font-size:30px;line-height:1.2;font-weight:900;color:#1f1f1f;letter-spacing:.02em;
+}
+.tags{list-style:none;margin:0 0 18px;padding:0;display:-webkit-box;display:-ms-flexbox;display:flex;-ms-flex-wrap:wrap;flex-wrap:wrap}
+.tags li{
+  background:#f27405;background:linear-gradient(135deg,#ff9a2e,#f26a00);
+  color:#fff;font-weight:800;font-size:15px;border-radius:999px;padding:6px 14px;margin:0 8px 8px 0;
+  box-shadow:0 3px 8px rgba(242,116,5,.28);
+}
+.lead{margin:0 0 20px;font-size:16px;color:#4a4a4a}
+.lead strong{color:#d95f00}
+
+/* ---------- LINE button ---------- */
+.btn-line{
+  display:-webkit-box;display:-ms-flexbox;display:flex;-webkit-box-align:center;-ms-flex-align:center;align-items:center;-webkit-box-pack:center;-ms-flex-pack:center;justify-content:center;
+  width:100%;min-height:60px;padding:14px 20px;border-radius:999px;
+  background:#06c755;color:#fff;text-decoration:none;
+  font-size:20px;font-weight:900;letter-spacing:.06em;
+  box-shadow:0 6px 0 #04913d,0 10px 20px rgba(6,199,85,.3);
+  -webkit-tap-highlight-color:transparent;
+  position:relative;
+  -webkit-animation:nudge 2.4s ease-in-out infinite;animation:nudge 2.4s ease-in-out infinite;
+}
+.btn-line:active{-webkit-transform:translateY(3px);transform:translateY(3px);box-shadow:0 3px 0 #04913d,0 5px 10px rgba(6,199,85,.3)}
+.btn-line svg{width:26px;height:26px;margin-right:10px;-ms-flex-negative:0;flex-shrink:0}
+.btn-note{margin:10px 0 0;text-align:center;font-size:13px;color:#7a7a7a}
+@-webkit-keyframes nudge{0%,100%{-webkit-transform:scale(1)}50%{-webkit-transform:scale(1.025)}}
+@keyframes nudge{0%,100%{transform:scale(1)}50%{transform:scale(1.025)}}
+
+/* ---------- Hero art ---------- */
+.art{margin:22px auto 0;max-width:420px}
+.art svg{display:block;width:100%;height:auto}
+
+/* ---------- Sections ---------- */
+section{padding:34px 0 8px}
+.sec-head{margin:0 0 18px}
+.sec-en{display:block;font-size:12px;letter-spacing:.16em;font-weight:700;color:#f27405}
+.sec-title{margin:2px 0 0;font-size:26px;line-height:1.3;font-weight:900;color:#1f1f1f}
+.sec-title::after{content:"";display:block;width:44px;height:5px;border-radius:3px;background:#f27405;margin-top:8px}
+
+/* Task cards */
+.tasks{list-style:none;margin:0;padding:0;display:-ms-grid;display:grid;grid-template-columns:1fr;gap:12px}
+.task{
+  background:#fff;border-radius:18px;padding:16px 16px 16px 16px;
+  box-shadow:0 4px 14px rgba(190,100,20,.12);border:1px solid #ffe0bf;
+  display:-webkit-box;display:-ms-flexbox;display:flex;-webkit-box-align:start;-ms-flex-align:start;align-items:flex-start;
+}
+.ico{
+  -ms-flex-negative:0;flex-shrink:0;width:54px;height:54px;border-radius:16px;margin-right:14px;
+  background:#fff1e0;background:linear-gradient(135deg,#fff3e4,#ffd9ad);
+  display:-webkit-box;display:-ms-flexbox;display:flex;-webkit-box-align:center;-ms-flex-align:center;align-items:center;-webkit-box-pack:center;-ms-flex-pack:center;justify-content:center;
+}
+.ico svg{width:32px;height:32px}
+.task .num{font-size:12px;font-weight:800;color:#f27405;letter-spacing:.12em}
+.task h3{margin:0 0 4px;font-size:19px;font-weight:900;color:#1f1f1f}
+.task p{margin:0;font-size:15px;color:#555}
+
+/* Pay panel */
+.pay{
+  background:#f27405;background:linear-gradient(135deg,#ff9a2e 0%,#f26a00 100%);
+  color:#fff;border-radius:22px;padding:22px 20px;box-shadow:0 8px 20px rgba(242,106,0,.3);
+}
+.pay .label{font-size:14px;font-weight:700;opacity:.95}
+.pay .price{font-size:40px;line-height:1.15;font-weight:900;margin:2px 0 4px;letter-spacing:.01em}
+.pay .price small{font-size:16px;font-weight:700;margin-left:4px}
+.pay .sub{font-size:14px;opacity:.95;margin:0}
+.checks{list-style:none;margin:14px 0 0;padding:0}
+.checks li{
+  position:relative;padding:12px 14px 12px 46px;margin:0 0 10px;background:#fff;border-radius:14px;
+  font-size:15.5px;color:#333;box-shadow:0 2px 8px rgba(190,100,20,.08);
+}
+.checks li::before{
+  content:"";position:absolute;left:14px;top:50%;margin-top:-12px;width:24px;height:24px;border-radius:50%;
+  background:#f27405 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6.5 12.5l3.6 3.6 7.4-7.6' fill='none' stroke='%23fff' stroke-width='2.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat;
+}
+.checks b{color:#d95f00}
+.pay + .checks{margin-top:14px}
+
+/* Requirements */
+.req{background:#fff;border-radius:20px;padding:6px 18px;border:1px solid #ffe0bf;box-shadow:0 4px 14px rgba(190,100,20,.1)}
+.req ul{list-style:none;margin:0;padding:0}
+.req li{padding:14px 0 14px 34px;position:relative;border-bottom:1px dashed #f2cfa6;font-size:15.5px}
+.req li:last-child{border-bottom:0}
+.req li::before{
+  content:"";position:absolute;left:0;top:18px;width:22px;height:22px;border-radius:50%;
+  background:#f27405 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6.5 12.5l3.6 3.6 7.4-7.6' fill='none' stroke='%23fff' stroke-width='2.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat;
+}
+.req li.plus::before{
+  background:#ffb703 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 5v14M5 12h14' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E") center/contain no-repeat;
+}
+.badge-plus{display:inline-block;background:#fff1d6;color:#c76a00;font-size:12px;font-weight:800;border-radius:6px;padding:1px 8px;margin-right:6px}
+
+/* Bottom CTA */
+.cta{
+  margin:34px 0 0;padding:34px 0 40px;text-align:center;
+  background:#ffe3c4;background:linear-gradient(180deg,#fff6ec 0%,#ffd9ad 100%);
+}
+.cta h2{margin:0 0 6px;font-size:26px;line-height:1.3;font-weight:900;color:#1f1f1f}
+.cta p{margin:0 0 20px;color:#5a5a5a;font-size:15.5px}
+.mini-tags{margin:16px 0 0;font-size:14px;font-weight:700;color:#8a4a10;letter-spacing:.06em}
+.footer{padding:18px 0 28px;text-align:center;font-size:12.5px;color:#8c8c8c;background:#ffd9ad}
+.footer p{margin:0 0 4px}
+
+/* ---------- Desktop ---------- */
+@media (min-width:768px){
+  .wrap{max-width:960px;padding:0 28px}
+  .hero{padding:44px 0 48px}
+  .hero .wrap{display:-webkit-box;display:-ms-flexbox;display:flex;-webkit-box-align:center;-ms-flex-align:center;align-items:center}
+  .hero-text{-webkit-box-flex:1;-ms-flex:1 1 52%;flex:1 1 52%;padding-right:28px}
+  .art{-webkit-box-flex:1;-ms-flex:1 1 48%;flex:1 1 48%;margin:0}
+  .hero h1{font-size:54px}
+  .hero h2{font-size:40px}
+  .btn-line{max-width:380px}
+  .btn-note{text-align:left;max-width:380px}
+  .tasks{grid-template-columns:1fr 1fr;gap:16px}
+  .two-col{display:-ms-grid;display:grid;grid-template-columns:1fr 1fr;gap:28px;-webkit-box-align:start;-ms-flex-align:start;align-items:start}
+  section{padding-top:48px}
+  .cta .btn-line{margin:0 auto;max-width:380px}
+}
+@media (max-width:360px){
+  .hero h1{font-size:34px}
+  .hero h2{font-size:26px}
+  .pay .price{font-size:34px}
+  .btn-line{font-size:18px}
+}
+@media (prefers-reduced-motion:reduce){.btn-line{-webkit-animation:none;animation:none}}
+</style>
+</head>
+<body>
+
+<!-- ============ HERO ============ -->
+<header class="hero">
+  <div class="wrap">
+    <div class="hero-text">
+      <span class="eyebrow">ONLINE PART-TIME RECRUITMENT</span>
+      <h1><span class="accent">兼職招募</span>！</h1>
+      <h2>線上營運夥伴</h2>
+      <ul class="tags">
+        <li>居家工作</li>
+        <li>時間自由</li>
+        <li>按件計酬</li>
+      </ul>
+      <p class="lead">只要具備<strong>基本電腦操作能力</strong>，即可申請。</p>
+
+      <a class="btn-line" href="https://lin.ee/rKHmYUE">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M12 2C6.48 2 2 5.58 2 10c0 3.95 3.55 7.26 8.35 7.89.33.07.77.22.88.5.1.25.07.65.03.9l-.14.85c-.04.25-.2.99.87.54 1.07-.45 5.77-3.4 7.87-5.82C20.28 13.3 22 11.8 22 10c0-4.42-4.48-8-10-8z"/></svg>
+        立即加入 LINE 諮詢
+      </a>
+      <p class="btn-note">點擊後將跳轉至官方 LINE 帳號</p>
+    </div>
+
+    <div class="art" aria-hidden="true">
+      <svg viewBox="0 0 420 340" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="og" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffa63d"/><stop offset="1" stop-color="#f26a00"/></linearGradient>
+        </defs>
+        <circle cx="210" cy="170" r="150" fill="#ffd9ad" opacity=".55"/>
+        <!-- background buildings -->
+        <rect x="40" y="110" width="70" height="170" rx="6" fill="#ffe9d0"/>
+        <rect x="320" y="90" width="64" height="190" rx="6" fill="#ffe9d0"/>
+        <!-- laptop -->
+        <rect x="95" y="70" width="230" height="150" rx="12" fill="#3a3a3a"/>
+        <rect x="104" y="79" width="212" height="132" rx="7" fill="#fff"/>
+        <rect x="104" y="79" width="212" height="22" rx="7" fill="url(#og)"/>
+        <rect x="114" y="86" width="60" height="8" rx="4" fill="#fff" opacity=".9"/>
+        <rect x="114" y="110" width="100" height="70" rx="6" fill="#ffe3c4"/>
+        <rect x="126" y="130" width="22" height="50" fill="#f6a355"/>
+        <rect x="152" y="120" width="24" height="60" fill="#f27405"/>
+        <rect x="180" y="138" width="22" height="42" fill="#f6a355"/>
+        <rect x="224" y="110" width="82" height="16" rx="5" fill="#ffe9d0"/>
+        <rect x="224" y="132" width="82" height="16" rx="5" fill="#ffe9d0"/>
+        <rect x="224" y="154" width="82" height="16" rx="5" fill="#ffe9d0"/>
+        <rect x="224" y="176" width="52" height="16" rx="5" fill="#ffe9d0"/>
+        <path d="M70 224h280l-18 26H88z" fill="#c9c9c9"/>
+        <rect x="70" y="220" width="280" height="8" rx="4" fill="#a9a9a9"/>
+        <!-- house on laptop -->
+        <polygon points="210,196 168,232 252,232" fill="url(#og)"/>
+        <rect x="178" y="232" width="64" height="44" fill="#fff"/>
+        <rect x="204" y="248" width="14" height="28" fill="#f27405"/>
+        <rect x="184" y="240" width="14" height="14" fill="#ffd9ad"/>
+        <rect x="224" y="240" width="14" height="14" fill="#ffd9ad"/>
+        <rect x="160" y="276" width="100" height="8" rx="4" fill="#7bc77a"/>
+        <!-- floating cards -->
+        <g>
+          <rect x="296" y="30" width="96" height="62" rx="12" fill="#fff" stroke="#ffe0bf"/>
+          <circle cx="314" cy="48" r="7" fill="#f27405"/><rect x="328" y="45" width="52" height="6" rx="3" fill="#e5e5e5"/>
+          <circle cx="314" cy="66" r="7" fill="#f27405"/><rect x="328" y="63" width="52" height="6" rx="3" fill="#e5e5e5"/>
+          <circle cx="314" cy="82" r="0" fill="#f27405"/>
+        </g>
+        <g>
+          <rect x="28" y="44" width="78" height="54" rx="12" fill="#fff" stroke="#ffe0bf"/>
+          <rect x="42" y="74" width="9" height="12" rx="2" fill="#f6a355"/>
+          <rect x="56" y="66" width="9" height="20" rx="2" fill="#f6a355"/>
+          <rect x="70" y="58" width="9" height="28" rx="2" fill="#f27405"/>
+          <rect x="84" y="52" width="9" height="34" rx="2" fill="#f27405"/>
+        </g>
+        <!-- pin -->
+        <g transform="translate(330 262)">
+          <path d="M0 0c-14 0-22 10-22 21 0 14 22 30 22 30s22-16 22-30C22 10 14 0 0 0z" fill="url(#og)"/>
+          <circle cx="0" cy="21" r="8" fill="#fff"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+</header>
+
+<main>
+<!-- ============ 四大任務 ============ -->
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-en">JOB DESCRIPTION</span>
+      <h2 class="sec-title">四大線上工作任務</h2>
+    </div>
+    <ul class="tasks">
+      <li class="task">
+        <div class="ico">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="#f27405" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="16" cy="8" rx="10" ry="4"/><path d="M6 8v8c0 2.2 4.5 4 10 4s10-1.8 10-4V8"/><path d="M6 16v8c0 2.2 4.5 4 10 4s10-1.8 10-4v-8"/></g></svg>
+        </div>
+        <div>
+          <span class="num">TASK 01</span>
+          <h3>房屋資料管理</h3>
+          <p>整理房屋物件資訊、基本資料及相關圖片，協助資料建檔與更新。</p>
+        </div>
+      </li>
+      <li class="task">
+        <div class="ico">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="#f27405" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 18v-3a11 11 0 0 1 22 0v3"/><rect x="3" y="17" width="5" height="8" rx="2"/><rect x="24" y="17" width="5" height="8" rx="2"/><path d="M26.5 25c0 3-3 4-7 4"/></g></svg>
+        </div>
+        <div>
+          <span class="num">TASK 02</span>
+          <h3>線上會員服務</h3>
+          <p>協助回覆會員基本操作問題、整理常見問題及服務紀錄。</p>
+        </div>
+      </li>
+      <li class="task">
+        <div class="ico">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="#f27405" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M16 3l11 4v8c0 7-4.6 12-11 14C9.6 27 5 22 5 15V7z"/><path d="M11 16l3.6 3.6L21.5 12"/></g></svg>
+        </div>
+        <div>
+          <span class="num">TASK 03</span>
+          <h3>平台內容審核</h3>
+          <p>依照平台規範，核對刊登資訊、圖片及文字內容。</p>
+        </div>
+      </li>
+      <li class="task">
+        <div class="ico">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="#f27405" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 29V12h10v17M14 29V5h14v24M2 29h28"/><path d="M19 10h4M19 15h4M19 20h4M8 17h2M8 22h2"/></g></svg>
+        </div>
+        <div>
+          <span class="num">TASK 04</span>
+          <h3>房地產資訊蒐集</h3>
+          <p>彙整區域房屋行情、租售資訊及房地產相關公開資料。</p>
+        </div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ 薪資與工作安排 + 應徵條件 ============ -->
+<section>
+  <div class="wrap">
+    <div class="two-col">
+      <div>
+        <div class="sec-head">
+          <span class="sec-en">PAY &amp; SCHEDULE</span>
+          <h2 class="sec-title">薪資待遇與工作安排</h2>
+        </div>
+        <div class="pay">
+          <div class="label">按件計酬・單件報酬</div>
+          <div class="price">NT$35～160<small>／件</small></div>
+          <p class="sub">依任務類型及作業難度核定</p>
+        </div>
+        <ul class="checks">
+          <li>每項任務於承接前，<b>明確告知工作內容及計酬金額</b>。</li>
+          <li><b>無固定排班</b>及每週最低工時限制，支援短時數兼職。</li>
+          <li>全程<b>居家辦公及遠端協作</b>，工作時間自主安排。</li>
+          <li>可依個人能力及時間，選擇適合的工作任務。</li>
+          <li>已完成並通過驗收的任務，<b>採每週固定結算</b>。</li>
+        </ul>
+      </div>
+
+      <div>
+        <div class="sec-head">
+          <span class="sec-en">REQUIREMENTS</span>
+          <h2 class="sec-title">應徵條件與加分經驗</h2>
+        </div>
+        <div class="req">
+          <ul>
+            <li>具備基本電腦操作、文書處理及網路資料整理能力。</li>
+            <li>做事細心，能獨立完成任務，自備電腦及穩定網路環境。</li>
+            <li class="plus"><span class="badge-plus">加分</span>具有房地產、行政文書、線上客服或平台營運相關經驗者。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ============ 底部 CTA ============ -->
+<div class="cta">
+  <div class="wrap">
+    <h2>工作新模式，時間自主安排</h2>
+    <p>有興趣或想了解更多？歡迎加入官方 LINE 諮詢。</p>
+    <a class="btn-line" href="https://lin.ee/rKHmYUE">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M12 2C6.48 2 2 5.58 2 10c0 3.95 3.55 7.26 8.35 7.89.33.07.77.22.88.5.1.25.07.65.03.9l-.14.85c-.04.25-.2.99.87.54 1.07-.45 5.77-3.4 7.87-5.82C20.28 13.3 22 11.8 22 10c0-4.42-4.48-8-10-8z"/></svg>
+      立即加入 LINE 諮詢
+    </a>
+    <div class="mini-tags">無經驗可　/　彈性接單　/　全程線上</div>
+  </div>
+</div>
+
+<footer class="footer" aria-hidden="true"></footer>
+
+</body>
+</html>

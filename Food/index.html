@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="format-detection" content="telephone=no">
+<title>Yummyday 美味日子｜徵美食分享家</title>
+<meta name="description" content="Yummyday 美味日子徵美食分享家：不限地區、線上投稿，每篇審核通過即可獲得 NT$250。">
+<style>
+:root{
+  --brown:#5a3220;
+  --brown-soft:#7a4a33;
+  --terra:#c2592b;
+  --terra-dark:#a5441d;
+  --pink:#ee5a74;
+  --pink-soft:#f9b9bd;
+  --blush:#fde4e0;
+  --cream:#fff7ea;
+  --paper:#fffaf1;
+  --butter:#fbd877;
+  --line:#06c755;
+  --line-dark:#04a847;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{
+  font-family:"PingFang TC","Noto Sans TC","Microsoft JhengHei","Heiti TC",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
+  color:var(--brown);
+  line-height:1.65;
+  font-size:16px;
+  background-color:#fbe3de;
+  background-image:
+    linear-gradient(90deg,rgba(238,120,120,.28) 50%,transparent 50%),
+    linear-gradient(rgba(238,120,120,.28) 50%,transparent 50%);
+  background-size:28px 28px;
+  overflow-x:hidden;
+}
+img,svg{max-width:100%;height:auto;display:block}
+a{color:inherit}
+
+.page{
+  width:100%;
+  max-width:640px;
+  margin:0 auto;
+  background:var(--cream);
+  box-shadow:0 0 40px rgba(90,50,32,.15);
+  overflow:hidden;
+}
+
+/* ---------- 共用元件 ---------- */
+.wrap{padding:0 20px}
+.hl{
+  background-image:linear-gradient(transparent 62%,var(--butter) 62%,var(--butter) 90%,transparent 90%);
+}
+.section{padding:44px 20px 8px}
+.sec-title{
+  text-align:center;
+  font-size:clamp(24px,6.6vw,30px);
+  font-weight:900;
+  letter-spacing:.04em;
+  color:var(--brown);
+  line-height:1.35;
+}
+.sec-title small{
+  display:block;
+  font-size:13px;
+  letter-spacing:.2em;
+  color:var(--terra);
+  font-weight:700;
+  margin-bottom:6px;
+}
+.sec-title .uline{
+  display:block;
+  width:92px;height:8px;margin:10px auto 0;
+  background:var(--butter);
+  border-radius:6px;
+  transform:rotate(-1.5deg);
+}
+
+/* ---------- LINE 按鈕 ---------- */
+.cta{
+  display:flex;align-items:center;justify-content:center;gap:10px;
+  width:100%;
+  min-height:64px;
+  padding:14px 22px;
+  background:var(--line);
+  color:#fff;
+  text-decoration:none;
+  font-size:clamp(19px,5.4vw,22px);
+  font-weight:900;
+  letter-spacing:.06em;
+  border-radius:999px;
+  border:3px solid #fff;
+  box-shadow:0 6px 0 var(--line-dark),0 12px 22px rgba(4,120,50,.28);
+  -webkit-tap-highlight-color:transparent;
+  animation:nudge 2.6s ease-in-out infinite;
+}
+.cta:active{transform:translateY(4px);box-shadow:0 2px 0 var(--line-dark),0 6px 12px rgba(4,120,50,.25)}
+.cta svg{width:30px;height:30px;flex:none}
+.cta-note{
+  text-align:center;font-size:13.5px;color:var(--brown-soft);margin-top:14px;font-weight:600;
+}
+@keyframes nudge{
+  0%,100%{transform:translateY(0)}
+  50%{transform:translateY(-3px)}
+}
+@media (prefers-reduced-motion:reduce){
+  .cta,.badge{animation:none}
+}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;
+  padding:0 0 34px;
+  background:
+    radial-gradient(circle at 85% 8%,rgba(251,216,119,.45) 0,rgba(251,216,119,0) 38%),
+    radial-gradient(circle at 5% 40%,rgba(249,185,189,.5) 0,rgba(249,185,189,0) 42%),
+    #fff1e3;
+}
+.gingham{
+  height:22px;
+  background-color:#fde4e0;
+  background-image:
+    linear-gradient(90deg,rgba(238,100,110,.45) 50%,transparent 50%),
+    linear-gradient(rgba(238,100,110,.45) 50%,transparent 50%);
+  background-size:22px 22px;
+}
+.brand{
+  display:flex;align-items:baseline;justify-content:center;gap:8px;
+  padding:22px 20px 4px;
+}
+.brand .en{
+  font-size:clamp(30px,9vw,40px);
+  font-weight:900;
+  color:var(--terra);
+  letter-spacing:-.01em;
+  line-height:1;
+  font-family:"Arial Rounded MT Bold","Nunito","Trebuchet MS",Arial,sans-serif;
+}
+.brand .zh{font-size:clamp(17px,4.8vw,21px);font-weight:900;color:var(--brown);letter-spacing:.06em}
+.brand-smile{width:130px;margin:0 auto 6px;padding-left:0}
+.hero h1{
+  text-align:center;
+  font-size:clamp(33px,9.4vw,50px);
+  line-height:1.28;
+  font-weight:900;
+  letter-spacing:.02em;
+  color:var(--brown);
+  padding:10px 16px 0;
+}
+.hero h1 .money{
+  color:var(--pink);
+  background-image:linear-gradient(transparent 70%,var(--butter) 70%,var(--butter) 92%,transparent 92%);
+  padding:0 4px;
+}
+.hero-art{
+  position:relative;
+  width:min(100%,380px);
+  margin:6px auto 0;
+}
+.hero-art svg{width:100%}
+.pills{display:grid;gap:12px;padding:0 20px;margin-top:-6px}
+.pill{
+  display:flex;align-items:center;gap:14px;
+  background:#fff;
+  border:2px solid #f6d6cd;
+  border-radius:26px;
+  padding:14px 18px;
+  box-shadow:0 5px 0 rgba(238,120,120,.18);
+  font-size:clamp(16px,4.5vw,19px);
+  font-weight:700;
+  line-height:1.5;
+}
+.pill svg{width:46px;height:46px;flex:none}
+.pill b{color:var(--pink);font-size:1.12em;font-weight:900;
+  background-image:linear-gradient(transparent 72%,var(--butter) 72%);}
+.badge-row{
+  display:flex;align-items:center;justify-content:center;
+  margin:26px 14px 22px;
+}
+.badge{
+  position:relative;
+  display:flex;align-items:center;gap:0;
+  animation:nudge 3.2s ease-in-out infinite;
+}
+.badge .tag{
+  flex:none;
+  width:76px;height:76px;border-radius:50%;
+  background:var(--butter);
+  color:var(--brown);
+  font-size:25px;font-weight:900;
+  display:flex;align-items:center;justify-content:center;
+  line-height:1.1;text-align:center;
+  border:3px dashed #fff;
+  box-shadow:0 0 0 3px var(--butter);
+  margin-right:-14px;
+  position:relative;z-index:2;
+  letter-spacing:.02em;
+}
+.badge .ribbon{
+  background:var(--pink);
+  color:#fff;
+  font-size:clamp(28px,8.4vw,40px);
+  font-weight:900;
+  letter-spacing:.06em;
+  padding:12px 26px 12px 32px;
+  border-radius:20px;
+  border:3px dashed rgba(255,255,255,.85);
+  outline:4px solid var(--pink);
+  box-shadow:0 8px 16px rgba(238,90,116,.3);
+  white-space:nowrap;
+}
+.hero .cta-box{padding:0 20px}
+
+/* ---------- 對象 / 理念 ---------- */
+.intro{padding:46px 20px 6px}
+.note-paper{
+  position:relative;
+  background:var(--paper);
+  border-radius:12px 26px 14px 24px;
+  padding:30px 22px 26px;
+  text-align:center;
+  box-shadow:0 8px 22px rgba(90,50,32,.12);
+  border:2px solid #f3e2cc;
+}
+.note-paper::before{
+  content:"";position:absolute;top:-14px;right:22px;width:96px;height:26px;
+  background:rgba(238,120,100,.35);
+  transform:rotate(4deg);
+  border-radius:3px;
+}
+.note-paper h2{
+  font-size:clamp(25px,7.2vw,34px);
+  line-height:1.4;font-weight:900;letter-spacing:.03em;
+}
+.note-paper h2 .hl{padding:0 3px}
+.strip{
+  margin:20px auto 0;
+  background:#f9cdbf;
+  border-radius:18px 40px 18px 40px / 40px 18px 40px 18px;
+  padding:11px 16px;
+  font-size:clamp(16px,4.5vw,19px);font-weight:900;
+  color:var(--brown);
+}
+.partner{margin-top:16px;font-size:clamp(15.5px,4.3vw,18px);font-weight:700;color:var(--brown-soft)}
+.bubble{
+  position:relative;
+  display:inline-block;
+  margin-top:20px;
+  background:#fff1c8;
+  border:2px solid #f6d98e;
+  border-radius:999px;
+  padding:10px 20px;
+  font-weight:800;font-size:clamp(14.5px,4vw,17px);
+}
+
+/* ---------- 工作內容 ---------- */
+.jobs{display:grid;gap:14px;margin-top:24px}
+.job{
+  display:flex;gap:14px;align-items:flex-start;
+  background:#fff;
+  border-radius:22px;
+  padding:18px 16px;
+  border:2px solid #f6e0d3;
+  box-shadow:0 5px 0 rgba(194,89,43,.14);
+}
+.job .num{
+  flex:none;
+  width:52px;
+  text-align:center;
+}
+.job .num span{
+  display:block;
+  font-size:13px;font-weight:900;color:var(--terra);letter-spacing:.1em;
+}
+.job .ico{
+  width:52px;height:52px;border-radius:16px;
+  background:var(--blush);
+  display:flex;align-items:center;justify-content:center;
+  margin-top:4px;
+}
+.job .ico svg{width:30px;height:30px}
+.job h3{font-size:clamp(18px,5vw,21px);font-weight:900;line-height:1.4;color:var(--brown)}
+.job p{margin-top:6px;font-size:15.5px;color:var(--brown-soft);font-weight:500}
+.job:nth-child(even) .ico{background:#fff1c8}
+
+/* ---------- 薪資 ---------- */
+.pay{margin:0;padding:48px 20px 10px}
+.pay-card{
+  position:relative;
+  text-align:center;
+  background:linear-gradient(160deg,#cf6532 0%,#b34a21 100%);
+  color:#fff;
+  border-radius:30px;
+  padding:34px 20px 28px;
+  box-shadow:0 10px 0 #8f3815,0 18px 30px rgba(143,56,21,.3);
+  border:3px dashed rgba(255,255,255,.55);
+  outline:5px solid #c2592b;
+  outline-offset:-1px;
+}
+.pay-card .label{
+  display:inline-block;
+  background:var(--butter);color:var(--brown);
+  font-weight:900;font-size:15px;letter-spacing:.14em;
+  padding:6px 18px;border-radius:999px;
+}
+.pay-card .per{margin-top:16px;font-size:clamp(17px,4.8vw,20px);font-weight:800;letter-spacing:.06em}
+.pay-card .price{
+  font-size:clamp(54px,17vw,78px);
+  font-weight:900;line-height:1.1;
+  letter-spacing:.01em;
+  margin:2px 0 4px;
+  color:#fff;
+  text-shadow:0 4px 0 rgba(90,32,10,.35);
+}
+.pay-card .price small{font-size:.38em;margin-right:6px;letter-spacing:.06em}
+.pay-list{
+  margin-top:18px;
+  display:grid;gap:10px;text-align:left;
+}
+.pay-list div{
+  background:rgba(255,255,255,.96);
+  color:var(--brown);
+  border-radius:18px;
+  padding:12px 16px;
+  font-size:15.5px;font-weight:600;line-height:1.55;
+}
+.pay-list b{color:var(--terra-dark);font-weight:900;margin-right:6px}
+
+/* ---------- 工作方式 ---------- */
+.how{display:grid;gap:12px;margin-top:24px}
+.how-item{
+  display:flex;align-items:center;gap:14px;
+  background:var(--paper);
+  border:2px solid #f3e2cc;
+  border-radius:22px;
+  padding:16px;
+}
+.how-item .ico{
+  flex:none;width:52px;height:52px;border-radius:50%;
+  background:var(--pink-soft);
+  display:flex;align-items:center;justify-content:center;
+}
+.how-item .ico svg{width:28px;height:28px}
+.how-item:nth-child(2) .ico{background:var(--butter)}
+.how-item:nth-child(3) .ico{background:#f9cdbf}
+.how-item h3{font-size:17.5px;font-weight:900;line-height:1.4}
+.how-item p{font-size:15.5px;color:var(--brown-soft);font-weight:600;line-height:1.55}
+
+/* ---------- 底部 CTA ---------- */
+.final{margin-top:46px;position:relative;padding:0 0 0}
+.final-inner{
+  position:relative;
+  padding:38px 20px 40px;
+  text-align:center;
+  background:
+    radial-gradient(circle at 90% 0%,rgba(251,216,119,.5) 0,rgba(251,216,119,0) 40%),
+    #fde4e0;
+}
+.final h2{
+  font-size:clamp(25px,7vw,32px);
+  font-weight:900;line-height:1.4;letter-spacing:.03em;
+}
+.final h2 em{font-style:normal;color:var(--pink)}
+.final p.sub{margin:10px 0 24px;font-size:16px;font-weight:700;color:var(--brown-soft)}
+.final .mini-art{width:150px;margin:0 auto 10px}
+footer{
+  background:var(--brown);color:#f6e4d2;
+  text-align:center;padding:22px 16px 28px;font-size:13.5px;letter-spacing:.06em;
+}
+footer b{color:#fff;font-size:15px;letter-spacing:.08em}
+
+/* ---------- 桌面微調 ---------- */
+@media (min-width:600px){
+  body{font-size:17px}
+  .page{margin:28px auto;border-radius:34px}
+  .jobs{grid-template-columns:1fr 1fr}
+  .job{flex-direction:column;gap:8px}
+  .job .num{width:auto;display:flex;align-items:center;gap:10px;text-align:left}
+  .job .num span{font-size:14px}
+  .job .ico{margin-top:0}
+  .how{grid-template-columns:1fr}
+}
+@media (max-width:360px){
+  .badge .tag{width:64px;height:64px;font-size:21px}
+  .badge .ribbon{padding:10px 16px 10px 24px;font-size:27px}
+  .pill{padding:12px 14px}
+  .pill svg{width:38px;height:38px}
+}
+</style>
+</head>
+<body>
+<div class="page">
+
+  <!-- ================= HERO ================= -->
+  <header class="hero">
+    <div class="gingham" aria-hidden="true"></div>
+
+    <div class="brand">
+      <span class="en">Yummyday</span>
+      <span class="zh">美味日子</span>
+    </div>
+    <svg class="brand-smile" viewBox="0 0 130 18" aria-hidden="true">
+      <path d="M8 6 Q65 26 122 6" fill="none" stroke="#c2592b" stroke-width="5" stroke-linecap="round"/>
+    </svg>
+
+    <h1>分享美食也可以<br>變成一份<span class="money">收入</span>？</h1>
+
+    <div class="hero-art" aria-hidden="true">
+      <svg viewBox="-6 0 360 250" xmlns="http://www.w3.org/2000/svg">
+        <!-- sparkles & hearts -->
+        <path d="M40 40 l5 12 12 5 -12 5 -5 12 -5 -12 -12 -5 12 -5z" fill="#fbd877"/>
+        <path d="M300 60 l4 9 9 4 -9 4 -4 9 -4 -9 -9 -4 9 -4z" fill="#fbd877"/>
+        <path d="M24 130 c-8 -9 -22 0 -12 11 l12 11 12 -11 c10 -11 -4 -20 -12 -11z" fill="#ee5a74"/>
+        <path d="M312 150 c-6 -7 -17 0 -9 8 l9 9 9 -9 c8 -8 -3 -15 -9 -8z" fill="#f9b9bd"/>
+        <!-- latte cup (behind) -->
+        <ellipse cx="258" cy="112" rx="56" ry="15" fill="#fff"/>
+        <ellipse cx="258" cy="112" rx="47" ry="11" fill="#c98a5a"/>
+        <path d="M258 104 c-10 0 -14 6 -8 10 l8 6 8 -6 c6 -4 2 -10 -8 -10z" fill="#fff3e3"/>
+        <path d="M202 114 H314 Q312 168 258 170 Q204 168 202 114z" fill="#fbe9e4" stroke="#f1cfc6" stroke-width="2"/>
+        <path d="M312 122 q26 2 22 22 q-4 16 -26 14" fill="none" stroke="#f1cfc6" stroke-width="6" stroke-linecap="round"/>
+        <!-- plate -->
+        <ellipse cx="160" cy="222" rx="146" ry="24" fill="#fff" stroke="#f2d3c8" stroke-width="3"/>
+        <ellipse cx="160" cy="219" rx="112" ry="16" fill="#fdeee8"/>
+        <!-- cake sponge bottom -->
+        <path d="M50 178 H270 V204 Q270 214 258 214 H62 Q50 214 50 204Z" fill="#f2c36a"/>
+        <!-- cream mid -->
+        <rect x="50" y="150" width="220" height="30" fill="#fffaf0"/>
+        <!-- strawberries halves -->
+        <g>
+          <path d="M72 150 H122 Q122 184 97 192 Q72 184 72 150Z" fill="#e94b5b"/>
+          <path d="M82 154 H112 Q112 176 97 182 Q82 176 82 154Z" fill="#ff8d96"/>
+          <path d="M93 156 H101 V172 H93Z" fill="#fff0ec"/>
+          <path d="M135 150 H185 Q185 184 160 192 Q135 184 135 150Z" fill="#e94b5b"/>
+          <path d="M145 154 H175 Q175 176 160 182 Q145 176 145 154Z" fill="#ff8d96"/>
+          <path d="M156 156 H164 V172 H156Z" fill="#fff0ec"/>
+          <path d="M198 150 H248 Q248 184 223 192 Q198 184 198 150Z" fill="#e94b5b"/>
+          <path d="M208 154 H238 Q238 176 223 182 Q208 176 208 154Z" fill="#ff8d96"/>
+          <path d="M219 156 H227 V172 H219Z" fill="#fff0ec"/>
+        </g>
+        <!-- sponge top -->
+        <rect x="50" y="122" width="220" height="30" fill="#f8dc95"/>
+        <circle cx="86" cy="137" r="2" fill="#e8b85a"/><circle cx="140" cy="141" r="2" fill="#e8b85a"/>
+        <circle cx="196" cy="134" r="2" fill="#e8b85a"/><circle cx="244" cy="140" r="2" fill="#e8b85a"/>
+        <!-- top cream -->
+        <path d="M50 124 Q50 104 76 104 H244 Q270 104 270 124Z" fill="#fffaf0"/>
+        <circle cx="84" cy="106" r="17" fill="#fff"/><circle cx="122" cy="102" r="17" fill="#fffaf0"/>
+        <circle cx="200" cy="102" r="17" fill="#fffaf0"/><circle cx="238" cy="106" r="17" fill="#fff"/>
+        <!-- top strawberry -->
+        <path d="M120 70 Q150 56 182 70 Q192 100 160 112 Q128 100 120 70Z" fill="#e94b5b"/>
+        <circle cx="140" cy="82" r="2" fill="#ffc3c8"/><circle cx="158" cy="78" r="2" fill="#ffc3c8"/>
+        <circle cx="172" cy="90" r="2" fill="#ffc3c8"/><circle cx="148" cy="98" r="2" fill="#ffc3c8"/>
+        <path d="M138 70 l12 -14 8 10 8 -10 12 14 -20 6z" fill="#4f9a55"/>
+        <!-- mint -->
+        <path d="M104 98 q-6 -16 12 -22 q8 14 -12 22z" fill="#5db16a"/>
+        <!-- steam -->
+        <path d="M244 84 q-8 -12 0 -22 q8 -10 0 -20" fill="none" stroke="#f1cfc6" stroke-width="4" stroke-linecap="round"/>
+        <path d="M268 80 q-8 -12 0 -22 q8 -10 0 -20" fill="none" stroke="#f1cfc6" stroke-width="4" stroke-linecap="round"/>
+      </svg>
+    </div>
+
+    <div class="pills">
+      <div class="pill">
+        <svg viewBox="0 0 48 48" aria-hidden="true">
+          <rect x="9" y="6" width="28" height="36" rx="4" fill="#fff" stroke="#5a3220" stroke-width="3"/>
+          <path d="M15 16h16M15 23h16M15 30h9" stroke="#5a3220" stroke-width="3" stroke-linecap="round"/>
+          <path d="M42 14l-18 18-3 8 8-3 18-18z" fill="#ee5a74" stroke="#5a3220" stroke-width="2.5" stroke-linejoin="round"/>
+        </svg>
+        <div>無需專業文章，只需要提供<br><b>200字內</b>的分享文即可</div>
+      </div>
+      <div class="pill">
+        <svg viewBox="0 0 48 48" aria-hidden="true">
+          <path d="M24 4 L4 24 L24 44 Z" fill="#f6c84b"/>
+          <path d="M24 4 L44 24 L24 44 Z" fill="#3fa968"/>
+          <path d="M24 14 L34 24 L24 34 L14 24Z" fill="#fff"/>
+        </svg>
+        <div>沒有任何相關經驗<br><b>也可以分享</b></div>
+      </div>
+    </div>
+
+    <div class="badge-row">
+      <div class="badge">
+        <div class="tag">尋找</div>
+        <div class="ribbon">美食分享家</div>
+      </div>
+    </div>
+
+    <div class="cta-box">
+      <a class="cta" href="https://lin.ee/rKHmYUE">
+        <svg viewBox="0 0 48 48" aria-hidden="true">
+          <path fill="#fff" d="M24 5C12.4 5 3 12.3 3 21.3c0 8.1 7.4 14.8 17.3 16.1.7.1 1.6.4 1.8 1 .2.5.1 1.3.1 1.8l-.3 1.7c-.1.5-.4 2 1.8 1.1s11.700-6.900 16-11.800C42.800 28 45 24.900 45 21.300 45 12.300 35.600 5 24 5z"/>
+          <path fill="#06c755" d="M15.500 25.700h-3.800c-.3 0-.5-.2-.5-.5V17c0-.3.200-.5.500-.5s.5.200.5.500v7.700h3.300c.3 0 .5.200.5.500s-.2.500-.5.500zm3.300-.5c0 .3-.2.500-.5.500s-.5-.2-.5-.5V17c0-.3.200-.5.500-.5s.5.200.5.500v8.200zm7.400 0c0 .2-.1.400-.3.500h-.2c-.2 0-.3-.1-.4-.2l-3.900-5.300v5c0 .3-.2.500-.5.500s-.5-.2-.5-.5V17c0-.2.100-.4.300-.5h.2c.2 0 .3.100.4.200l3.900 5.300V17c0-.3.200-.5.500-.5s.5.200.5.500v8.200zm5.900-7.700h-3.300v2.500h3.300c.3 0 .5.200.5.500s-.2.500-.5.500h-3.300v2.600h3.300c.3 0 .5.200.5.500s-.2.500-.5.500h-3.800c-.3 0-.5-.2-.5-.5V17c0-.3.200-.5.500-.5h3.800c.3 0 .5.200.5.500s-.2.500-.5.500z"/>
+        </svg>
+        <span>加入官方 LINE 諮詢</span>
+      </a>
+      <p class="cta-note">點擊按鈕加入官方 LINE，即可進一步諮詢</p>
+    </div>
+  </header>
+
+  <!-- ================= 理念 ================= -->
+  <section class="intro" aria-label="招募理念">
+    <div class="note-paper">
+      <h2>你喜歡到新開的店<br><span class="hl">品嚐食物</span>？</h2>
+      <div class="strip">無論是什麼店，都值得被看見 ♡</div>
+      <p class="partner">我們希望找到熱愛分享的夥伴</p>
+      <div class="bubble">📷 不論多久前吃過的餐廳都可以分享</div>
+    </div>
+  </section>
+
+  <!-- ================= 工作內容 ================= -->
+  <section class="section" aria-label="工作內容">
+    <h2 class="sec-title"><small>WORK CONTENT</small>工作內容<span class="uline"></span></h2>
+
+    <div class="jobs">
+      <article class="job">
+        <div class="num">
+          <span>01</span>
+          <div class="ico">
+            <svg viewBox="0 0 32 32" aria-hidden="true">
+              <circle cx="14" cy="14" r="9" fill="none" stroke="#c2592b" stroke-width="3"/>
+              <path d="M21 21l8 8" stroke="#c2592b" stroke-width="3.5" stroke-linecap="round"/>
+              <path d="M10 15l3 3 6-7" fill="none" stroke="#ee5a74" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+        </div>
+        <div>
+          <h3>發掘值得推薦的店家</h3>
+          <p>無論是下午茶、咖啡店、小吃店等等，都可以。</p>
+        </div>
+      </article>
+
+      <article class="job">
+        <div class="num">
+          <span>02</span>
+          <div class="ico">
+            <svg viewBox="0 0 32 32" aria-hidden="true">
+              <path d="M9 3v10M5 3v8a4 4 0 0 0 8 0V3M9 13v16" fill="none" stroke="#c2592b" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M24 29V3c-4 2-6 7-6 12 0 3 2 5 6 5" fill="none" stroke="#ee5a74" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+        </div>
+        <div>
+          <h3>特色餐廳推薦</h3>
+          <p>分享自己知道或實際體驗過的優質餐廳，介紹店家特色、招牌料理及推薦餐點。</p>
+        </div>
+      </article>
+
+      <article class="job">
+        <div class="num">
+          <span>03</span>
+          <div class="ico">
+            <svg viewBox="0 0 32 32" aria-hidden="true">
+              <rect x="5" y="3" width="18" height="24" rx="3" fill="none" stroke="#c2592b" stroke-width="2.8"/>
+              <path d="M10 10h8M10 15h8M10 20h5" stroke="#c2592b" stroke-width="2.6" stroke-linecap="round"/>
+              <path d="M29 9L17 21l-2 6 6-2L33 13z" transform="translate(-3 0)" fill="#ee5a74" stroke="#5a3220" stroke-width="1.8" stroke-linejoin="round"/>
+            </svg>
+          </div>
+        </div>
+        <div>
+          <h3>美食內容投稿</h3>
+          <p>將美食資訊整理成文章，包含店家名稱、地址、餐點介紹、價格、照片及個人推薦心得。</p>
+        </div>
+      </article>
+
+      <article class="job">
+        <div class="num">
+          <span>04</span>
+          <div class="ico">
+            <svg viewBox="0 0 32 32" aria-hidden="true">
+              <path d="M16 28S4 20 4 11.500C4 7.500 7 5 10.300 5c2.500 0 4.400 1.300 5.700 3.400C17.300 6.300 19.200 5 21.700 5 25 5 28 7.500 28 11.500 28 20 16 28 16 28z" fill="#ee5a74"/>
+              <path d="M10 11.500c0-1.300 1-2.200 2.300-2.200" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+        </div>
+        <div>
+          <h3>美食生活分享</h3>
+          <p>不限制美食類型，只要是值得推薦的美食，都可以投稿分享。</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ================= 薪資 ================= -->
+  <section class="pay" aria-label="薪資待遇">
+    <h2 class="sec-title" style="margin-bottom:24px"><small>SALARY</small>薪資待遇<span class="uline"></span></h2>
+    <div class="pay-card">
+      <span class="label">稿費計算</span>
+      <div class="per">每篇美食分享</div>
+      <div class="price"><small>NT$</small>250</div>
+      <div class="pay-list">
+        <div><b>文章字數</b>200 字以內</div>
+        <div><b>計薪方式</b>每篇投稿經審核通過後，即可獲得 NT$250 報酬。</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 工作方式 ================= -->
+  <section class="section" aria-label="工作時間與方式" style="padding-top:40px">
+    <h2 class="sec-title"><small>HOW IT WORKS</small>工作時間與方式<span class="uline"></span></h2>
+
+    <div class="how">
+      <div class="how-item">
+        <div class="ico">
+          <svg viewBox="0 0 32 32" aria-hidden="true">
+            <path d="M16 29s-10-9-10-17a10 10 0 0 1 20 0c0 8-10 17-10 17z" fill="#ee5a74" stroke="#5a3220" stroke-width="2"/>
+            <circle cx="16" cy="12" r="4" fill="#fff"/>
+          </svg>
+        </div>
+        <div>
+          <h3>工作地點</h3>
+          <p>不限地區，線上投稿即可。</p>
+        </div>
+      </div>
+      <div class="how-item">
+        <div class="ico">
+          <svg viewBox="0 0 32 32" aria-hidden="true">
+            <path d="M4 12l8-3 3-6 3 6 8 3-6 5 2 9-7-4-7 4 2-9z" fill="#fff" stroke="#5a3220" stroke-width="2" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <div>
+          <h3>工作方式</h3>
+          <p>自行發掘美食並整理投稿內容。</p>
+        </div>
+      </div>
+      <div class="how-item">
+        <div class="ico">
+          <svg viewBox="0 0 32 32" aria-hidden="true">
+            <circle cx="16" cy="16" r="12" fill="#fff" stroke="#5a3220" stroke-width="2.4"/>
+            <path d="M16 8v8l5 3" fill="none" stroke="#ee5a74" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <div>
+          <h3>時間彈性</h3>
+          <p>無須每天固定上班，有值得分享的美食即可投稿。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 底部 CTA ================= -->
+  <section class="final" aria-label="加入諮詢">
+    <div class="gingham" aria-hidden="true"></div>
+    <div class="final-inner">
+      <svg class="mini-art" viewBox="0 0 150 90" aria-hidden="true">
+        <ellipse cx="75" cy="80" rx="68" ry="9" fill="#fff" stroke="#f2d3c8" stroke-width="2"/>
+        <path d="M24 52H126V70Q126 76 120 76H30Q24 76 24 70Z" fill="#f2c36a"/>
+        <rect x="24" y="38" width="102" height="14" fill="#fffaf0"/>
+        <path d="M32 38H52Q52 52 42 55Q32 52 32 38Z" fill="#e94b5b"/>
+        <path d="M64 38H84Q84 52 74 55Q64 52 64 38Z" fill="#e94b5b"/>
+        <path d="M96 38H116Q116 52 106 55Q96 52 96 38Z" fill="#e94b5b"/>
+        <path d="M24 38V30Q24 24 32 24H118Q126 24 126 30V38Z" fill="#f8dc95"/>
+        <path d="M24 26Q24 14 40 14H110Q126 14 126 26Z" fill="#fffaf0"/>
+        <path d="M60 10Q75 2 92 10Q96 24 76 28Q58 24 60 10Z" fill="#e94b5b"/>
+        <path d="M68 10l7-8 5 6 5-6 6 8-12 4z" fill="#4f9a55"/>
+      </svg>
+      <h2>想把<em>愛吃的店</em>分享出去嗎？</h2>
+      <p class="sub">加入官方 LINE，即可進一步諮詢</p>
+      <a class="cta" href="https://lin.ee/rKHmYUE">
+        <svg viewBox="0 0 48 48" aria-hidden="true">
+          <path fill="#fff" d="M24 5C12.4 5 3 12.3 3 21.3c0 8.1 7.4 14.8 17.3 16.1.7.1 1.6.4 1.8 1 .2.5.1 1.3.1 1.8l-.3 1.7c-.1.5-.4 2 1.8 1.1s11.700-6.900 16-11.800C42.800 28 45 24.900 45 21.300 45 12.300 35.600 5 24 5z"/>
+          <path fill="#06c755" d="M15.500 25.700h-3.800c-.3 0-.5-.2-.5-.5V17c0-.3.200-.5.500-.5s.5.200.5.500v7.700h3.300c.3 0 .5.200.5.500s-.2.500-.5.500zm3.300-.5c0 .3-.2.500-.5.500s-.5-.2-.5-.5V17c0-.3.200-.5.500-.5s.5.200.5.500v8.200zm7.400 0c0 .2-.1.400-.3.500h-.2c-.2 0-.3-.1-.4-.2l-3.900-5.300v5c0 .3-.2.500-.5.500s-.5-.2-.5-.5V17c0-.2.100-.4.300-.5h.2c.2 0 .3.100.4.200l3.900 5.300V17c0-.3.200-.5.500-.5s.5.200.5.500v8.200zm5.900-7.700h-3.300v2.500h3.300c.3 0 .5.200.5.500s-.2.500-.5.500h-3.300v2.600h3.300c.3 0 .5.200.5.500s-.2.500-.5.500h-3.800c-.3 0-.5-.2-.5-.5V17c0-.3.200-.5.500-.5h3.800c.3 0 .5.200.5.500s-.2.500-.5.500z"/>
+        </svg>
+        <span>加入官方 LINE 諮詢</span>
+      </a>
+    </div>
+  </section>
+
+  <footer>
+    <b>Yummyday 美味日子</b><br>
+    徵「美食分享家」
+  </footer>
+</div>
+</body>
+</html>
